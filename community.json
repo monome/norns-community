@@ -13,10 +13,11 @@
       "description": "melodic gesture scaling for sequence exploration",
       "discussion_url": "https://llllllll.co/t/orography/75967",
       "documentation_url": "https://github.com/liamelliot/orographyNorns/blob/main/README.md",
-      "tags": 
-      ["norns", 
-      "sequencer", 
-      "16n"]
+      "tags": [
+        "norns",
+        "sequencer",
+        "16n"
+      ]
     },
     {
       "project_name": "_awed",
