@@ -2114,6 +2114,22 @@
       ]
     },
     {
+      "project_name": "mutr",
+      "project_url": "https://github.com/minimalresonancefold/mutr",
+      "author": "minimalresonancefold",
+      "description": "generative drum sequencer: 6 tracks, mutating grooves, strains of samples, euclid, p-locks, plaits",
+      "documentation_url": "https://github.com/minimalresonancefold/mutr/blob/main/README.md",
+      "tags": [
+        "sequencer",
+        "drum",
+        "generative",
+        "engine",
+        "grid",
+        "arc",
+        "crow"
+      ]
+    },
+    {
       "project_name": "muses",
       "project_url": "https://github.com/nolliegray/muses",
       "author": "nolliegray",
