@@ -3191,6 +3191,20 @@
       ]
     },
     {
+      "project_name": "shoal",
+      "project_url": "https://github.com/giovannilami/shoal",
+      "author": "giovannilami",
+      "description": "Four generative melody tracks based on Shoal by Ormer Modular, with MIDI, n.b. and optional 16x8 Grid control.",
+      "discussion_url": "https://llllllll.co/t/shoal-generative-melodies-for-norns/75630",
+      "documentation_url": "https://github.com/giovannilami/shoal/blob/main/README.md",
+      "tags": [
+        "generative",
+        "sequencer",
+        "midi",
+        "grid"
+      ]
+    },
+    {
       "project_name": "showers",
       "project_url": "https://github.com/justmat/showers",
       "author": "justmat",
