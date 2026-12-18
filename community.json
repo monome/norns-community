@@ -2114,6 +2114,21 @@
       ]
     },
     {
+      "project_name": "muta",
+      "project_url": "https://github.com/minimalresonancefold/muta",
+      "author": "minimalresonancefold",
+      "description": "generative mutation sequencer: 6 tracks, per-step p-locks, euclid, arp, plaits",
+      "documentation_url": "https://github.com/minimalresonancefold/muta/blob/main/README.md",
+      "tags": [
+        "sequencer",
+        "generative",
+        "engine",
+        "grid",
+        "arc",
+        "crow"
+      ]
+    },
+    {
       "project_name": "muses",
       "project_url": "https://github.com/nolliegray/muses",
       "author": "nolliegray",
