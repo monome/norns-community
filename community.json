@@ -298,17 +298,6 @@
       ]
     },
     {
-      "project_name": "barclaude",
-      "project_url": "https://github.com/danielrigler/barclaude",
-      "author": "dddstudio",
-      "description": "Two-voice stereo looper for monome norns",
-      "discussion_url": "https://llllllll.co/t/barclaude/76091",
-      "tags": [
-        "looper",
-        "audio_fx"
-      ]
-    },
-    {
       "project_name": "barcode",
       "project_url": "https://github.com/schollz/barcode",
       "author": "infinitedigits",
